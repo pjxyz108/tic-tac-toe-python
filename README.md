@@ -2,8 +2,8 @@
 Console Tic-Tac-Toe game in Python
 
 ## How to Run
-'''bash
-python Tic-Tac-Toe.py 
+```bash
+python Tic-Tac-Toe.py```
 
 
 
